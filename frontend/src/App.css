@@ -1,0 +1,13 @@
+/* App Container Styles */
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Ensure proper stacking */
+.app-container > * {
+  position: relative;
+  z-index: 1;
+}
